@@ -80,20 +80,6 @@ with open(input_file_path, 'r', encoding='utf-8') as f:
 
 lines = [line.rstrip('\n') for line in lines]
 
-with open(multi_greedy_output_path, 'w', encoding='utf-8') as f:
-    f.write("# Multi-greedy results (each line corresponds to one input)\n")
-    f.write("# Format: [candidate1, candidate2, ..., candidate32]\n\n")
-
-
-with open(greedy_output_path, 'w', encoding='utf-8') as f:
-    f.write("# Greedy decoding results (each line corresponds to one input)\n")
-    f.write("# Format: [greedy_output] (single element list for consistency)\n\n")
-
-
-with open(sample_output_path, 'w', encoding='utf-8') as f:
-    f.write("# Random sampling results (32 samples per input)\n")
-    f.write("# Format: [sample1, sample2, ..., sample32]\n\n")
-
 
 for idx, line in enumerate(lines):
 
