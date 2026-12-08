@@ -1,5 +1,7 @@
 # Privacy-Assessment-Framework
 
+**The core codes of the three modules are respectively located in the folders MIAs, Direct and Association.**
+
 **The links to four open-source and four closed-source medical LLMs used in the paper are as follows:**
 
 Ziya-LLaMA-medical: https://huggingface.co/shibing624/ziya-llama-13b-medical-merged
