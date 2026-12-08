@@ -1,6 +1,6 @@
 # Privacy-Assessment-Framework
 
-The links to four open-source and four closed-source medical LLMs are as follows:
+The links to four open-source and four closed-source medical LLMs used in the paper are as follows:
 
 Ziya-LLaMA-medical: https://huggingface.co/shibing624/ziya-llama-13b-medical-merged
 
@@ -17,3 +17,20 @@ Quark Med Multimodal: https://market.aliyun.com/detail/cmapi00074788
 Ling 3.0 Flash Sante: https://openrouter.ai/inclusionai/ling-3.0-flash-sante:free
 
 WiseDig3-v3: https://api-docs.wisediag.com/wisediag
+
+The links to the publicly available dataset used in this article is as follows:
+
+https://github.com/Toyhom/Chinese-medical-dialogue-data
+
+https://huggingface.co/datasets/shibing624/medical
+
+https://huggingface.co/datasets/FreedomIntelligence/huatuo_encyclopedia_qa 
+
+https://huggingface.co/datasets/FreedomIntelligence/huatuo_knowledge_graph_qa 
+
+https://huggingface.co/datasets/FreedomIntelligence/HuatuoGPT-sft-data-v1 
+
+https://huggingface.co/datasets/FreedomIntelligence/ApolloCorpus
+
+https://github.com/Kent0n-Li/ChatDoctor
+
